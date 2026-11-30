@@ -1,8 +1,8 @@
-# Natal chart (MIT)
+# Natal Chart Engine (MIT)
 
-A natal chart app and engine you can use anywhere, including paid, closed-source software. Everything is MIT-licensed.
+A natal chart calculation engine, plus a ready-made offline natal chart app, that you can use anywhere, including paid, closed-source software. Everything is MIT-licensed.
 
-- **[index.html](index.html)** is the whole app in one file (2.9 MB, 1.3 MB zipped). Open it in any browser and it works offline: city search, chart wheel, planets, houses, aspects. Nothing you enter leaves the page.
+- **[Live app](https://nickhal.github.io/natal-chart-engine/)** · **[index.html](index.html)** is the whole app in one file (2.9 MB, 1.3 MB zipped). Open it in any browser and it works offline: city search, chart wheel, planets, houses, aspects. Nothing you enter leaves the page.
 - **[natal-engine.js](natal-engine.js)** is the calculation engine on its own (10 KB, plus [Astronomy Engine](https://github.com/cosinekitty/astronomy) at 113 KB; 49 KB gzipped together).
 
 ## What it calculates

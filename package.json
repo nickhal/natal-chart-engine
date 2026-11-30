@@ -1,5 +1,5 @@
 {
-  "name": "natal-engine",
+  "name": "natal-chart-engine",
   "version": "1.0.0",
   "description": "MIT-licensed natal chart engine (planets, true node, mean Lilith, Placidus/Porphyry/whole-sign/equal houses) and a single-file offline natal chart app.",
   "main": "natal-engine.js",
